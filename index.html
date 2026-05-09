@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Preparation Roadmap</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Tabler Icons for consistency with your original code -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+<body>
+
+<div class="container">
+    <header class="roadmap-header">
+        <h1>College Placement Preparation Roadmap</h1>
+        <p>A comprehensive guide covering Aptitude, DSA, Core Subjects, and Soft Skills.</p>
+    </header>
+
+    <div class="legend">
+        <div class="leg-item"><div class="leg-dot bg-danger"></div> Must-do</div>
+        <div class="leg-item"><div class="leg-dot bg-warning"></div> Important</div>
+        <div class="leg-item"><div class="leg-dot bg-success"></div> Good to have</div>
+        <div class="leg-item"><div class="leg-dot bg-info"></div> Differentiator</div>
+        <div class="leg-tip">Tap any topic to see details</div>
+    </div>
+
+    <!-- Phase 1 -->
+    <section class="phase-block" data-phase="1">
+        <div class="phase-indicator bar-danger"></div>
+        <div class="phase-header">
+            <div class="phase-num num-danger">1</div>
+            <div class="phase-info">
+                <h2 class="phase-title">Foundation — Aptitude & Quantitative skills</h2>
+                <p class="phase-sub">Build this first. It's the entry gate for 90% of campus drives.</p>
+            </div>
+        </div>
+        <div class="week-chips">
+            <span class="week-chip"><i class="ti ti-clock"></i> Weeks 1–3</span>
+            <span class="week-chip"><i class="ti ti-hourglass-high"></i> 30 min/day</span>
+            <span class="week-chip"><i class="ti ti-book"></i> IndiaBIX · PrepInsta · RS Aggarwal</span>
+        </div>
+        <div class="topics-grid">
+            <div class="topic-card" onclick="toggle('apt-quant')">
+                <i class="ti ti-math topic-icon"></i>
+                <div class="topic-name">Quantitative aptitude</div>
+                <div class="topic-items">Percentages, profit/loss, time-speed, ratios, averages</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('apt-logical')">
+                <i class="ti ti-puzzle topic-icon"></i>
+                <div class="topic-name">Logical reasoning</div>
+                <div class="topic-items">Patterns, series, syllogisms, blood relations, seating</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('apt-verbal')">
+                <i class="ti ti-writing topic-icon"></i>
+                <div class="topic-name">Verbal ability</div>
+                <div class="topic-items">Reading comprehension, vocabulary, fill-in-the-blanks, error spotting</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('apt-di')">
+                <i class="ti ti-chart-bar topic-icon"></i>
+                <div class="topic-name">Data interpretation</div>
+                <div class="topic-items">Bar charts, pie charts, tables, line graphs, caselet DI</div>
+                <span class="tag tag-imp">Important</span>
+            </div>
+        </div>
+
+        <!-- Detail Panels -->
+        <div id="apt-quant" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('apt-quant')">close</button>
+                <h3 class="detail-title">Quantitative aptitude — what to study</h3>
+                <ul>
+                    <li>Percentages, profit & loss, simple & compound interest</li>
+                    <li>Time, speed & distance; time & work; pipes & cisterns</li>
+                    <li>Ratios, proportions, averages, mixtures & alligations</li>
+                    <li>Number theory: HCF, LCM, remainders, divisibility rules</li>
+                    <li>Permutation & combination, probability</li>
+                    <li>Geometry basics: area, perimeter, mensuration</li>
+                </ul>
+            </div>
+        </div>
+        <div id="apt-logical" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('apt-logical')">close</button>
+                <h3 class="detail-title">Logical reasoning — what to study</h3>
+                <ul>
+                    <li>Number series, letter series, coding-decoding</li>
+                    <li>Syllogisms (Venn diagrams approach)</li>
+                    <li>Blood relations, directions, seating arrangements</li>
+                    <li>Analogies, odd one out, mirror images</li>
+                    <li>Statement & conclusion, cause & effect</li>
+                </ul>
+            </div>
+        </div>
+        <div id="apt-verbal" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('apt-verbal')">close</button>
+                <h3 class="detail-title">Verbal ability — what to study</h3>
+                <ul>
+                    <li>Reading comprehension — passage-based questions</li>
+                    <li>Synonyms, antonyms, one-word substitutions</li>
+                    <li>Sentence correction, error spotting</li>
+                    <li>Para-jumbles, fill in the blanks</li>
+                    <li>Idioms & phrases</li>
+                </ul>
+            </div>
+        </div>
+        <div id="apt-di" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('apt-di')">close</button>
+                <h3 class="detail-title">Data interpretation — what to study</h3>
+                <ul>
+                    <li>Bar graphs, line charts, pie charts — read & calculate</li>
+                    <li>Tabular data with multi-step calculation</li>
+                    <li>Caselet DI (paragraph-based data)</li>
+                    <li>Mixed DI sets (common in TCS, Wipro, Infosys)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="connector"><i class="ti ti-arrow-down"></i></div>
+
+    <!-- Phase 2 -->
+    <section class="phase-block" data-phase="2">
+        <div class="phase-indicator bar-warning"></div>
+        <div class="phase-header">
+            <div class="phase-num num-warning">2</div>
+            <div class="phase-info">
+                <h2 class="phase-title">Data structures & algorithms</h2>
+                <p class="phase-sub">The technical interview backbone. Non-negotiable for product & service companies.</p>
+            </div>
+        </div>
+        <div class="week-chips">
+            <span class="week-chip"><i class="ti ti-clock"></i> Weeks 2–8</span>
+            <span class="week-chip"><i class="ti ti-code"></i> 1–2 problems/day</span>
+            <span class="week-chip"><i class="ti ti-external-link"></i> LeetCode · GFG · Love Babbar sheet</span>
+        </div>
+        <div class="topics-grid">
+            <div class="topic-card" onclick="toggle('dsa-basics')">
+                <i class="ti ti-list topic-icon"></i>
+                <div class="topic-name">Arrays & strings</div>
+                <div class="topic-items">Two pointers, sliding window, prefix sums, sorting tricks</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('dsa-ll')">
+                <i class="ti ti-link topic-icon"></i>
+                <div class="topic-name">Linked lists</div>
+                <div class="topic-items">Reversal, merge, cycle detection, doubly linked list</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('dsa-stack')">
+                <i class="ti ti-stack topic-icon"></i>
+                <div class="topic-name">Stack & queue</div>
+                <div class="topic-items">Monotonic stack, BFS using queue, balanced parentheses</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('dsa-tree')">
+                <i class="ti ti-binary-tree topic-icon"></i>
+                <div class="topic-name">Trees & BST</div>
+                <div class="topic-items">Traversals, height, LCA, BST operations, AVL basics</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('dsa-graph')">
+                <i class="ti ti-topology-star topic-icon"></i>
+                <div class="topic-name">Graphs</div>
+                <div class="topic-items">BFS, DFS, Dijkstra, topological sort, cycle detection</div>
+                <span class="tag tag-imp">Important</span>
+            </div>
+            <div class="topic-card" onclick="toggle('dsa-dp')">
+                <i class="ti ti-table topic-icon"></i>
+                <div class="topic-name">Dynamic programming</div>
+                <div class="topic-items">Knapsack, LCS, LIS, coin change, grid DP, memoization</div>
+                <span class="tag tag-imp">Important</span>
+            </div>
+            <div class="topic-card" onclick="toggle('dsa-search')">
+                <i class="ti ti-search topic-icon"></i>
+                <div class="topic-name">Searching & sorting</div>
+                <div class="topic-items">Binary search variants, merge sort, quick sort, counting sort</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('dsa-hashing')">
+                <i class="ti ti-hash topic-icon"></i>
+                <div class="topic-name">Hashing & maps</div>
+                <div class="topic-items">HashMap, frequency counting, anagram checks, two-sum variants</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+        </div>
+
+        <!-- Detail Panels for Phase 2 -->
+        <div id="dsa-basics" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('dsa-basics')">close</button>
+                <h3 class="detail-title">Arrays & strings — key problems</h3>
+                <ul><li>Kadane's algorithm (max subarray sum)</li><li>Two-sum, three-sum, subarray with given sum</li><li>Sliding window: longest substring without repeat, max in window</li><li>Prefix sums: range queries, equilibrium index</li><li>Matrix: spiral order, rotate, search in sorted matrix</li><li>String: anagram, palindrome, pattern matching (KMP basics)</li></ul>
+            </div>
+        </div>
+        <div id="dsa-ll" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('dsa-ll')">close</button>
+                <h3 class="detail-title">Linked lists — key problems</h3>
+                <ul><li>Reverse a linked list (iterative & recursive)</li><li>Detect and find cycle entry (Floyd's algorithm)</li><li>Merge two sorted linked lists</li><li>Find middle node, nth from end</li><li>Flatten a multilevel linked list</li></ul>
+            </div>
+        </div>
+        <div id="dsa-stack" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('dsa-stack')">close</button>
+                <h3 class="detail-title">Stack & queue — key problems</h3>
+                <ul><li>Balanced parentheses, min stack</li><li>Next greater element (monotonic stack)</li><li>Implement queue using stacks</li><li>BFS: level-order traversal using queue</li><li>Sliding window maximum</li></ul>
+            </div>
+        </div>
+        <div id="dsa-tree" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('dsa-tree')">close</button>
+                <h3 class="detail-title">Trees & BST — key problems</h3>
+                <ul><li>Inorder, preorder, postorder (recursive & iterative)</li><li>Height, diameter, level-order of binary tree</li><li>Lowest common ancestor (LCA)</li><li>BST: insert, delete, validate, kth smallest</li><li>Serialize/deserialize a binary tree</li></ul>
+            </div>
+        </div>
+        <div id="dsa-graph" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('dsa-graph')">close</button>
+                <h3 class="detail-title">Graphs — key problems</h3>
+                <ul><li>BFS & DFS on adjacency list/matrix</li><li>Detect cycle in directed & undirected graphs</li><li>Topological sort (Kahn's + DFS method)</li><li>Dijkstra's shortest path</li><li>Number of islands, word ladder, clone graph</li></ul>
+            </div>
+        </div>
+        <div id="dsa-dp" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('dsa-dp')">close</button>
+                <h3 class="detail-title">Dynamic programming — key problems</h3>
+                <ul><li>0/1 Knapsack, unbounded knapsack</li><li>Longest common subsequence (LCS)</li><li>Longest increasing subsequence (LIS)</li><li>Coin change, rod cutting</li><li>Grid DP: unique paths, minimum path sum</li><li>Egg drop, matrix chain multiplication</li></ul>
+            </div>
+        </div>
+        <div id="dsa-search" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('dsa-search')">close</button>
+                <h3 class="detail-title">Searching & sorting — key problems</h3>
+                <ul><li>Binary search on answer (rotated array, find peak)</li><li>Merge sort (also for inversion count)</li><li>Quick sort with pivot strategies</li><li>Counting sort, radix sort for special inputs</li><li>Search in 2D matrix</li></ul>
+            </div>
+        </div>
+        <div id="dsa-hashing" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('dsa-hashing')">close</button>
+                <h3 class="detail-title">Hashing & maps — key problems</h3>
+                <ul><li>Two sum, subarray sum equals k</li><li>Group anagrams, valid anagram</li><li>First non-repeating character</li><li>Longest consecutive sequence</li><li>Implement hash map from scratch (rare but impressive)</li></ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="connector"><i class="ti ti-arrow-down"></i></div>
+
+    <!-- Phase 3 -->
+    <section class="phase-block" data-phase="3">
+        <div class="phase-indicator bar-success"></div>
+        <div class="phase-header">
+            <div class="phase-num num-success">3</div>
+            <div class="phase-info">
+                <h2 class="phase-title">Core computer science subjects</h2>
+                <p class="phase-sub">Asked heavily in technical interviews, especially for service & core companies.</p>
+            </div>
+        </div>
+        <div class="week-chips">
+            <span class="week-chip"><i class="ti ti-clock"></i> Weeks 4–8</span>
+            <span class="week-chip"><i class="ti ti-refresh"></i> 1 subject/week rotation</span>
+            <span class="week-chip"><i class="ti ti-notes"></i> GFG · InterviewBit · GATE notes</span>
+        </div>
+        <div class="topics-grid">
+            <div class="topic-card" onclick="toggle('cs-os')">
+                <i class="ti ti-cpu topic-icon"></i>
+                <div class="topic-name">Operating systems</div>
+                <div class="topic-items">Processes, threads, scheduling, memory, deadlock, synchronization</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('cs-cn')">
+                <i class="ti ti-network topic-icon"></i>
+                <div class="topic-name">Computer networks</div>
+                <div class="topic-items">OSI model, TCP/IP, HTTP/HTTPS, DNS, routing, subnetting</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('cs-dbms')">
+                <i class="ti ti-database topic-icon"></i>
+                <div class="topic-name">DBMS & SQL</div>
+                <div class="topic-items">Normalization, transactions, ACID, joins, indexing, SQL queries</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('cs-oops')">
+                <i class="ti ti-code topic-icon"></i>
+                <div class="topic-name">OOP concepts</div>
+                <div class="topic-items">Encapsulation, inheritance, polymorphism, abstraction, design patterns</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('cs-sys')">
+                <i class="ti ti-server topic-icon"></i>
+                <div class="topic-name">System design basics</div>
+                <div class="topic-items">Scalability, load balancing, caching, DB sharding (for SDE roles)</div>
+                <span class="tag tag-good">Good to have</span>
+            </div>
+            <div class="topic-card" onclick="toggle('cs-se')">
+                <i class="ti ti-git-branch topic-icon"></i>
+                <div class="topic-name">Software engineering</div>
+                <div class="topic-items">SDLC, Agile/Scrum, Git basics, testing fundamentals</div>
+                <span class="tag tag-good">Good to have</span>
+            </div>
+        </div>
+
+        <!-- Detail Panels for Phase 3 -->
+        <div id="cs-os" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('cs-os')">close</button>
+                <h3 class="detail-title">OS — must-know topics</h3>
+                <ul><li>Process vs thread, context switching, PCB</li><li>Scheduling algorithms: FCFS, SJF, Round Robin, Priority</li><li>Deadlock: conditions, prevention, Banker's algorithm</li><li>Memory management: paging, segmentation, virtual memory, page replacement (LRU, FIFO)</li><li>Synchronization: mutex, semaphore, monitors, producer-consumer</li><li>File systems: inode, directory structure</li></ul>
+            </div>
+        </div>
+        <div id="cs-cn" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('cs-cn')">close</button>
+                <h3 class="detail-title">Networks — must-know topics</h3>
+                <ul><li>OSI 7 layers — function of each layer</li><li>TCP vs UDP — use cases, 3-way handshake, 4-way termination</li><li>HTTP vs HTTPS, SSL/TLS basics</li><li>DNS resolution process, ARP, DHCP</li><li>IP addressing, subnetting, CIDR notation</li><li>Routing protocols: RIP, OSPF, BGP (concept level)</li><li>Congestion control: slow start, TCP window</li></ul>
+            </div>
+        </div>
+        <div id="cs-dbms" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('cs-dbms')">close</button>
+                <h3 class="detail-title">DBMS & SQL — must-know topics</h3>
+                <ul><li>ER model, relational model, keys (primary, foreign, candidate)</li><li>Normalization: 1NF, 2NF, 3NF, BCNF with examples</li><li>ACID properties: atomicity, consistency, isolation, durability</li><li>Transactions, concurrency, locking, deadlock in DB</li><li>SQL: joins (inner, left, right, full), subqueries, group by, having</li><li>Indexing: B-tree, hash index, clustered vs non-clustered</li><li>Views, stored procedures, triggers</li></ul>
+            </div>
+        </div>
+        <div id="cs-oops" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('cs-oops')">close</button>
+                <h3 class="detail-title">OOP — must-know topics</h3>
+                <ul><li>4 pillars: encapsulation, inheritance, polymorphism, abstraction</li><li>Overloading vs overriding, method resolution order</li><li>Abstract class vs interface</li><li>Constructor, destructor, copy constructor</li><li>Design patterns: Singleton, Factory, Observer (common interview picks)</li><li>SOLID principles (basic level)</li></ul>
+            </div>
+        </div>
+        <div id="cs-sys" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('cs-sys')">close</button>
+                <h3 class="detail-title">System design — good to know</h3>
+                <ul><li>Scalability: horizontal vs vertical scaling</li><li>Load balancers: round-robin, least connections</li><li>Caching: Redis, cache invalidation, TTL</li><li>Database replication & sharding basics</li><li>CAP theorem: consistency, availability, partition tolerance</li><li>Design a URL shortener / rate limiter</li></ul>
+            </div>
+        </div>
+        <div id="cs-se" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('cs-se')">close</button>
+                <h3 class="detail-title">Software engineering — basics</h3>
+                <ul><li>SDLC phases: requirement → design → code → test → deploy → maintain</li><li>Agile vs Waterfall, Scrum ceremonies, sprint</li><li>Git: commit, branch, merge, rebase, pull request</li><li>Testing types: unit, integration, regression, black-box, white-box</li></ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="connector"><i class="ti ti-arrow-down"></i></div>
+
+    <!-- Phase 4 -->
+    <section class="phase-block" data-phase="4">
+        <div class="phase-indicator bar-info"></div>
+        <div class="phase-header">
+            <div class="phase-num num-info">4</div>
+            <div class="phase-info">
+                <h2 class="phase-title">Communication & soft skills</h2>
+                <p class="phase-sub">The final filter. Many technically strong candidates fail here.</p>
+            </div>
+        </div>
+        <div class="week-chips">
+            <span class="week-chip"><i class="ti ti-clock"></i> Weeks 1–12 (ongoing)</span>
+            <span class="week-chip"><i class="ti ti-messages"></i> Practice daily</span>
+            <span class="week-chip"><i class="ti ti-users"></i> Peers · Mirror · Mock interviews</span>
+        </div>
+        <div class="topics-grid">
+            <div class="topic-card" onclick="toggle('comm-speak')">
+                <i class="ti ti-microphone topic-icon"></i>
+                <div class="topic-name">Spoken English</div>
+                <div class="topic-items">Clarity, pace, pronunciation, filler word reduction</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('comm-hr')">
+                <i class="ti ti-user-check topic-icon"></i>
+                <div class="topic-name">HR interview prep</div>
+                <div class="topic-items">Tell me about yourself, strengths/weakness, goals, STAR method</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('comm-gd')">
+                <i class="ti ti-users topic-icon"></i>
+                <div class="topic-name">Group discussion</div>
+                <div class="topic-items">Entry, structure, counter-argument, moderating, time management</div>
+                <span class="tag tag-imp">Important</span>
+            </div>
+            <div class="topic-card" onclick="toggle('comm-email')">
+                <i class="ti ti-mail topic-icon"></i>
+                <div class="topic-name">Professional writing</div>
+                <div class="topic-items">Email etiquette, thank-you notes, formal reports, cover letters</div>
+                <span class="tag tag-good">Good to have</span>
+            </div>
+        </div>
+
+        <div id="comm-speak" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('comm-speak')">close</button>
+                <h3 class="detail-title">Spoken English — how to practice</h3>
+                <ul><li>Record yourself answering mock interview questions — listen back critically</li><li>Reduce fillers: "umm", "like", "you know" — replace with a breath</li><li>Practice shadowing: listen to a sentence, pause, repeat it</li><li>Speak to a mirror for 5 minutes daily on a random topic</li><li>Explain DSA concepts aloud like you're teaching</li></ul>
+            </div>
+        </div>
+        <div id="comm-hr" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('comm-hr')">close</button>
+                <h3 class="detail-title">HR interview — top questions to prepare</h3>
+                <ul><li>"Tell me about yourself" — 90-second structured pitch</li><li>"Why this company?" — show you researched them specifically</li><li>"Strengths & weaknesses" — be honest, show self-awareness + growth</li><li>"Where do you see yourself in 5 years?" — align with the role</li><li>STAR method: Situation, Task, Action, Result</li><li>"Do you have any questions?" — always prepare 1 thoughtful question</li></ul>
+            </div>
+        </div>
+        <div id="comm-gd" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('comm-gd')">close</button>
+                <h3 class="detail-title">Group discussion — tactics</h3>
+                <ul><li>Enter early: "I'd like to start by framing the topic…"</li><li>Use structured arguments: point → reason → example → conclusion</li><li>Acknowledge and counter: "That's a valid point, however…"</li><li>Give space: don't interrupt; invite quieter members to speak</li><li>Summarize at the end if no one else does — shows leadership</li></ul>
+            </div>
+        </div>
+        <div id="comm-email" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('comm-email')">close</button>
+                <h3 class="detail-title">Professional writing — basics</h3>
+                <ul><li>Email: clear subject, one ask per email, polite but direct</li><li>Thank-you note post-interview: send within 24 hours</li><li>Cover letter: 3 paragraphs — hook, fit, close</li><li>LinkedIn summary: written in first person, achievement-focused</li></ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="connector"><i class="ti ti-arrow-down"></i></div>
+
+    <!-- Phase 5 -->
+    <section class="phase-block" data-phase="5">
+        <div class="phase-indicator bar-special"></div>
+        <div class="phase-header">
+            <div class="phase-num num-special">5</div>
+            <div class="phase-info">
+                <h2 class="phase-title">Profile building & differentiators</h2>
+                <p class="phase-sub">What separates you from candidates with the same marks.</p>
+            </div>
+        </div>
+        <div class="week-chips">
+            <span class="week-chip"><i class="ti ti-history"></i> Ongoing from week 1</span>
+            <span class="week-chip"><i class="ti ti-brand-github"></i> GitHub · LinkedIn · Resume</span>
+        </div>
+        <div class="topics-grid">
+            <div class="topic-card" onclick="toggle('prof-resume')">
+                <i class="ti ti-file-text topic-icon"></i>
+                <div class="topic-name">Resume</div>
+                <div class="topic-items">ATS-friendly, 1 page, action verbs, quantified impact</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('prof-linkedin')">
+                <i class="ti ti-brand-linkedin topic-icon"></i>
+                <div class="topic-name">LinkedIn profile</div>
+                <div class="topic-items">Headline, summary, projects, skills, connections, activity</div>
+                <span class="tag tag-must">Must-do</span>
+            </div>
+            <div class="topic-card" onclick="toggle('prof-projects')">
+                <i class="ti ti-code-circle topic-icon"></i>
+                <div class="topic-name">Projects & GitHub</div>
+                <div class="topic-items">2–3 solid projects, clean READMEs, pinned repos, commit history</div>
+                <span class="tag tag-imp">Important</span>
+            </div>
+            <div class="topic-card" onclick="toggle('prof-intern')">
+                <i class="ti ti-briefcase topic-icon"></i>
+                <div class="topic-name">Internships & certifications</div>
+                <div class="topic-items">Internshala, NPTEL, Coursera, Google/AWS certs</div>
+                <span class="tag tag-info">Differentiator</span>
+            </div>
+            <div class="topic-card" onclick="toggle('prof-campsync')">
+                <i class="ti ti-star topic-icon"></i>
+                <div class="topic-name">CampSync.ai</div>
+                <div class="topic-items">Read senior interview experiences, company-wise prep, AI-guided path</div>
+                <span class="tag tag-info">Differentiator</span>
+            </div>
+            <div class="topic-card" onclick="toggle('prof-mock')">
+                <i class="ti ti-activity topic-icon"></i>
+                <div class="topic-name">Mock interviews & contests</div>
+                <div class="topic-items">Pramp, Codeforces rounds, LeetCode contests, peer mock GDs</div>
+                <span class="tag tag-imp">Important</span>
+            </div>
+        </div>
+
+        <div id="prof-resume" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('prof-resume')">close</button>
+                <h3 class="detail-title">Resume — what matters</h3>
+                <ul><li>1 page maximum — recruiters spend 7 seconds on it</li><li>ATS-safe format: clean fonts, no tables/graphics, standard section names</li><li>Action verb start: "Built", "Designed", "Reduced", "Improved"</li><li>Quantify everything: "reduced load time by 40%", "served 500+ users"</li><li>Sections: Education → Skills → Projects → Experience → Achievements</li></ul>
+            </div>
+        </div>
+        <div id="prof-linkedin" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('prof-linkedin')">close</button>
+                <h3 class="detail-title">LinkedIn — what to complete</h3>
+                <ul><li>Headline: "Final year CSE student | Java, DSA, Full-stack | Seeking SDE roles"</li><li>Summary: first-person, 3–4 lines, ends with "Open to opportunities"</li><li>Add all projects with links, descriptions, tech stack used</li><li>Add skills (at least 10) and get endorsements from peers</li><li>Connect with 200+ people: batchmates, seniors, professors, alumni</li></ul>
+            </div>
+        </div>
+        <div id="prof-projects" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('prof-projects')">close</button>
+                <h3 class="detail-title">Projects — what works</h3>
+                <ul><li>2 solid projects beat 10 shallow ones</li><li>Full-stack web app OR ML model with UI is the gold standard</li><li>README must have: what it does, tech stack, setup steps, screenshots</li><li>Pinned repos on GitHub profile — make the first impression count</li></ul>
+            </div>
+        </div>
+        <div id="prof-intern" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('prof-intern')">close</button>
+                <h3 class="detail-title">Internships & certifications</h3>
+                <ul><li>Internshala & LinkedIn: apply to 5–10 internships; even 2-month ones count</li><li>NPTEL certifications: free, AICTE-recognized, on technical subjects</li><li>Google: Android Basics, TensorFlow, Cloud certs</li><li>AWS Cloud Practitioner: beginner-friendly, high value for cloud roles</li></ul>
+            </div>
+        </div>
+        <div id="prof-campsync" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('prof-campsync')">close</button>
+                <h3 class="detail-title">CampSync.ai — how to use it</h3>
+                <h2><a href="https://campsync-ai.vercel.app/" target="_blank">Access CampSync.AI Here</a></h2>
+                <ul><li>Search by company name to find interview experiences from seniors</li><li>Read round-by-round breakdowns: aptitude → technical → HR</li><li>Note which DSA topics and HR questions came up repeatedly</li><li>Use the AI-guided prep path based on your target company</li></ul>
+            </div>
+        </div>
+        <div id="prof-mock" class="detail-panel">
+            <div class="detail-content">
+                <button class="close-btn" onclick="close_panel('prof-mock')">close</button>
+                <h3 class="detail-title">Mock interviews & practice</h3>
+                <ul><li>Pramp: free peer-to-peer mock technical interviews</li><li>LeetCode weekly contest: trains you for timed pressure</li><li>Schedule mock HR rounds with a friend every 2 weeks</li><li>Record your mock answers — watch for hesitation</li></ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="connector"><i class="ti ti-rocket"></i></div>
+
+    <!-- Final Strategy -->
+    <div class="final-box">
+        <h3 class="final-title"><i class="ti ti-flag-2"></i> Placement Drive — You're Ready</h3>
+        <div class="final-grid">
+            <div class="final-card"><strong>Day before</strong>Revise core concepts, sleep 8 hrs, lay out formals</div>
+            <div class="final-card"><strong>Aptitude round</strong>Time-box each question, skip & return, no negative-mark traps</div>
+            <div class="final-card"><strong>Technical round</strong>Think aloud, start with brute force, optimize step by step</div>
+            <div class="final-card"><strong>HR round</strong>Confident posture, STAR answers, genuine curiosity, ask one question</div>
+        </div>
+        <div class="cta-area">
+            <button class="main-cta" onclick="alert('Week-by-week schedule coming soon!')">Get a 3-month weekly schedule ↗</button>
+        </div>
+    </div>
+
+    <!-- Attribution Footer -->
+    <footer class="author-attribution">
+        <div class="author-card">
+            <div class="author-avatar"><i class="ti ti-user-star"></i></div>
+            <div class="author-info">
+                <p class="prepared-by">Roadmap prepared by</p>
+                <h4 class="author-name">Praveen Kumar V</h4>
+                <p class="author-meta">B.E CSE (AI & ML) • Software Engineer</p>
+                <p class="author-founder">Founder of <strong>Campsync.AI</strong></p>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
